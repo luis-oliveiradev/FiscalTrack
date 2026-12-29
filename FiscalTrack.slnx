@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FiscalTrack.Domain/FiscalTrack.Domain.csproj" />
+  <Project Path="FiscalTrack.Infrastructure/FiscalTrack.Infrastructure.csproj" />
+  <Project Path="FiscalTrack.Tests/FiscalTrack.Tests.csproj" />
+  <Project Path="FiscalTrackAPI/FiscalTrackAPI.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+@host = https://localhost:7203
+
+### Enviar
+POST {{host}}/documentos
+Content-Type: application/json
+
+{ "chaveAcesso": "11111111111111111111111111111111111111111111", "valorTotal": 150.75 }
+
+### Listar
+GET {{host}}/documentos
+
+### Detalhar (cole o id retornado)
+GET {{host}}/documentos/COLE-O-ID
+
+### Reprocessar
+POST {{host}}/documentos/COLE-O-ID/reprocessar
