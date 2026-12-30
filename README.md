@@ -1,6 +1,6 @@
 # FiscalTrack
 
-API de estudo em .NET 10 para monitorar integrações fiscais (NF-e/NFC-e), com uma SEFAZ simulada. Usa apenas dados fictícios.
+API em .NET 10 para monitorar integrações fiscais (NF-e/NFC-e), com uma SEFAZ simulada. Usa apenas dados fictícios.
 
 ## Funcionalidades
 - Cadastro idempotente pela chave de acesso (409 se o valor for diferente)
