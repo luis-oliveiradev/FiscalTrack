@@ -19,8 +19,8 @@ public class DocumentoFiscal
 
     public DocumentoFiscal(string chaveAcesso, decimal valorTotal)
     {
-        if (chaveAcesso is null || chaveAcesso.Length != 44 || !chaveAcesso.All(char.IsAsciiLetterOrDigit))
-            throw new ArgumentException("A chave de acesso deve ter 44 letras ou números.");
+        if (!ValidadorChaveAcesso.EhValida(chaveAcesso))
+            throw new ArgumentException("Chave de acesso inválida.");
         if (valorTotal <= 0)
             throw new ArgumentException("O valor total deve ser maior que zero.");
 

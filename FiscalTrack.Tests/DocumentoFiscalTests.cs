@@ -5,9 +5,11 @@ namespace FiscalTrack.Tests;
 
 public class DocumentoFiscalTests
 {
+    public const string ChaveValida = "32261211222333000181550010000000011123456786";
+
     private static DocumentoFiscal CriarEmProcessamento()
     {
-        var documento = new DocumentoFiscal(new string('1', 44), 100m);
+        var documento = new DocumentoFiscal(ChaveValida, 100m);
         documento.IniciarProcessamento();
         return documento;
     }
@@ -61,9 +63,17 @@ public class DocumentoFiscalTests
 
     [Theory]
     [InlineData("123", 100)]
-    [InlineData("11111111111111111111111111111111111111111111", 0)]
+    [InlineData(ChaveValida, 0)]
     public void Dados_invalidos_nao_criam_documento(string chave, int valor)
     {
         Assert.Throws<ArgumentException>(() => new DocumentoFiscal(chave, valor));
+    }
+
+    [Theory]
+    [InlineData("32261211222333000181550010000000011123456787")]
+    [InlineData("32261211222333000181570010000000011123456783")]
+    public void Chave_invalida_e_recusada(string chave)
+    {
+        Assert.False(ValidadorChaveAcesso.EhValida(chave));
     }
 }

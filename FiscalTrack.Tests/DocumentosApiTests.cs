@@ -1,7 +1,6 @@
 using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;
-using FiscalTrack.Domain;
 using FiscalTrack.Infrastructure.Data;
 using FiscalTrackAPI.Workers;
 using Microsoft.AspNetCore.Hosting;
@@ -11,7 +10,6 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
-using Microsoft.Extensions.Hosting;
 using Xunit;
 
 namespace FiscalTrack.Tests;
@@ -44,7 +42,7 @@ public class DocumentosApiTests : IDisposable
 {
     private readonly ApiFactory _factory = new();
     private readonly HttpClient _client;
-    private readonly string _chave = new('1', 44);
+    private readonly string _chave = DocumentoFiscalTests.ChaveValida;
 
     public DocumentosApiTests() => _client = _factory.CreateClient();
 
