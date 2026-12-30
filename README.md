@@ -425,6 +425,6 @@ O Worker atual foi projetado para execução em uma única instância. Um cenár
 
 ---
 
-**Desenvolvido por Luis Oliveira**  
+**Desenvolvido por Luis Enrique Oliveira**  
 GitHub: [@luis-oliveiradev](https://github.com/luis-oliveiradev)  
 Repositório: [FiscalTrack](https://github.com/luis-oliveiradev/FiscalTrack)
