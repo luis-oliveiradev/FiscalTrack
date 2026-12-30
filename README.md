@@ -151,7 +151,7 @@ flowchart TD
     N -->|Autorizado| O[Status Autorizado]
     N -->|Rejeitado| P[Status Rejeitado]
     N -->|Falha técnica| Q[Status FalhaTecnica]
-    Q --> R[POST /documentos/{id}/reprocessar]
+    Q --> R[Solicitar reprocessamento pela API]
     R --> J
     O --> S[Atualizar histórico]
     P --> S
